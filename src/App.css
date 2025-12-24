@@ -1,0 +1,60 @@
+/* App.css */
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: radial-gradient(circle at 20% 20%, #0f172a, #000);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Glowing gradient lines */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, #00ffff22, #ff00ff22);
+  mask-image: radial-gradient(circle at center, black 20%, transparent 70%);
+  animation: rotateBg 10s linear infinite;
+}
+
+@keyframes rotateBg {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating particles */
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(0, 255, 255, 0.7);
+  filter: blur(1px);
+  animation: floatParticle 10s ease-in-out infinite;
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Neon glow text */
+.neon-text {
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+}
+
+/* Card glow hover */
+.course-card:hover {
+  box-shadow: 0 0 25px #00ffff33;
+  transform: translateY(-8px) scale(1.03);
+  transition: all 0.3s ease-in-out;
+}
